@@ -3,6 +3,8 @@ import requests
 import os
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 # Load the API key securely
 load_dotenv()
 
